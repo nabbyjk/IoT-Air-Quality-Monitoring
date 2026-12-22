@@ -3,7 +3,7 @@
 
 // Wi-Fi Configuration
 const char* ssid = "rushiros_2.4G";
-const char* password = "Jpa1077wtv5031";
+const char* password = "**************";
 
 // MQTT Broker (Ubuntu VM IP)
 const char* mqtt_server = "192.168.100.113";
